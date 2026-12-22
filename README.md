@@ -13,7 +13,8 @@ The app is actually intended solely to demonstrate what a portable desktop appli
 It does not require Electron, as it includes its own embedded browser. 
 It has its own folder selection dialogue and, like a genuine desktop application, is capable of using external local tools such as ffmpeg or yt-dlp.
 
-As I want to be on the safe side for legal reasons, I have secured the EVD download function with a licence key. I do not intend to publish the licence key.
+# A licence key is required
+As I want to be on the safe side for legal reasons, I have secured the EVD download function with a licence key. I do not intend to publish the `licence key`.
 
 
 [![GitHub release (with filter)](https://img.shields.io/github/downloads/hswlab/EasyVideoDownloader/total?style=for-the-badge&label=download%20EasyVideoDownloader
